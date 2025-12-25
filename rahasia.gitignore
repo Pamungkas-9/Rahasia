@@ -1,0 +1,11 @@
+# Folder hasil compile (Sangat Penting!)
+/target/
+/out/
+
+# Konfigurasi IntelliJ (Opsional, agar tidak bentrok setting antar laptop)
+.idea/
+*.iml
+
+# File sistem
+.DS_Store
+Thumbs.db
